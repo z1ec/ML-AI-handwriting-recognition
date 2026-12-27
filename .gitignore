@@ -1,0 +1,25 @@
+# Datasets
+data/
+*.zip
+*.tar.gz
+
+# Trained models
+models/
+*.pt
+*.pth
+*.onnx
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# System
+.DS_Store
