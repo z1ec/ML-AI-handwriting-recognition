@@ -2,7 +2,7 @@
 
 My first machine learning project: a program that looks at a handwritten character and says what it is. It starts with digits, moves on to letters, and ends with almost every character on a keyboard.
 
-> **Status:** in progress, December 2026 – January 2027. No results yet.
+> **Status:** in progress, December 2026 – January 2027. Stage 1 of 6 is done.
 
 ```mermaid
 flowchart LR
@@ -11,6 +11,8 @@ flowchart LR
     C --> D["Probability<br/>for each character"]
     D --> E["Answer: 7"]
 ```
+
+![25 handwritten digits from the dataset, with their labels](docs/images/samples.png)
 
 ## Why this project
 
@@ -22,7 +24,7 @@ I build each model myself and compare it with the previous one, so every step ha
 
 | # | Stage | Characters | Model | Test accuracy |
 | --- | --- | --- | --- | --- |
-| 1 | First look | digits | compare with the average digit | – |
+| 1 | First look | digits | compare with the average digit | 81.5% |
 | 2 | First training | digits | one layer, NumPy | – |
 | 3 | Neural network | digits | two layers, PyTorch | – |
 | 4 | Letters | digits and letters, 47 classes | convolutional network | – |
